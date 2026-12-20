@@ -1,0 +1,14 @@
+---
+layout:     post
+title:      "OpenWRT 升级"
+subtitle:   "Hardware"
+date:       2026-12-20 20:40:00
+author:     "OpenWRT"
+catalog: false
+published: true
+header-style: text
+tags:
+  - Performance hints
+---
+
+HAProxy
